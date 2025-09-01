@@ -1,0 +1,23 @@
+
+p{
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.players{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.player-wrapper h3{
+    margin-top: 20px;
+}
+
+.player-wrapper p{
+    margin-right: 50px;
+}
+
+

@@ -1,0 +1,18 @@
+
+.walk-body{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 40px;
+}
+
+
+
+
+.walk-wrapper p{
+    margin-right: 100px;
+}
+
+.walk-wrapper h3{
+    margin-top: 20px;
+}

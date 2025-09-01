@@ -1,0 +1,35 @@
+
+.news-body{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    gap: 80px;
+    margin-bottom: 50px;
+
+}
+
+.ani{
+    width: 150px;
+}
+
+.hin{
+    width: 150px;
+    margin-bottom: 40px;
+}
+
+.hin img{
+    margin-bottom: 40px;
+}
+
+.pnn{
+    width: 250px;
+}
+
+
+.tycon{
+    width: 200px;
+}
+
+.tri{
+    width: 250px;
+}

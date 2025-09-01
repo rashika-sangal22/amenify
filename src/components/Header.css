@@ -1,0 +1,74 @@
+
+ .header-first{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+
+
+.form {
+  flex: 2;
+  display: flex;
+  justify-content: flex-end; /* aligns form to right */
+  
+}
+
+.form form {
+  width: 700px; /* or your preferred width */
+   margin-top: 50px;
+}
+
+.form button{
+    padding: 18px;
+    color: white;
+    background-color: black;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form input{
+    padding: 10px;
+    width: 600px;
+    border-radius: 13px;
+    border-color: gray;
+    margin: 10px;
+}
+
+.form label{
+    color: gray;
+}
+
+.form select{
+    padding: 10px;
+    width: 620px;
+    border-radius: 13px;
+    margin: 10px;
+}
+
+
+.header-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+
+
+.room-logo {
+  flex: 1;
+}
+
+
+.room {
+  width: 750px;
+  height: auto;
+  border-radius: 10px;
+  margin-left: 10px;
+  margin-top: 40px;
+}
+

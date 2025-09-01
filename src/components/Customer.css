@@ -1,0 +1,50 @@
+
+h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+
+.cards{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 30px;
+
+}
+
+
+.card{
+    background-color: lightpink;
+    width: 400px;
+    padding: 25px;
+    height: 600px;
+}
+
+
+.abhi-img{
+    padding-left: 40px;
+}
+
+
+
+.school-img{
+    width: 300px;
+    border-radius: 50px;
+    padding-left: 40px;
+}
+
+.ayush-img{
+     width: 300px;
+    border-radius: 50px;
+     padding-left: 40px;
+
+}
+
+
+.card p{
+    padding-top: 30px;
+}

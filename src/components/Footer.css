@@ -1,0 +1,49 @@
+
+
+.dotted-line{
+     border: none;
+            border-top: 1px dotted black;
+}
+
+
+.footer{
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+
+.foo-p{
+    margin: 30px;
+    margin-left: 20px;
+}
+
+
+
+.footer-body{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.city-body{
+    display: flex;
+    justify-content: center;
+}
+
+.foo-body p{
+    margin: 30px;
+}
+
+.city-body ul li{
+    margin: 20px;
+    margin-left: 70px;
+}
+
+
+.about-body ul li{
+    margin: 25px;
+    margin-right: 100px;
+}
+
+

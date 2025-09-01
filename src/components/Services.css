@@ -1,0 +1,42 @@
+
+.service-header{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+
+.services-header-logos{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 35px;
+}
+
+.services-wrapper{
+    gap: 90px;
+}
+
+
+.services-wrapper h3{
+  margin-left: 5px;
+}
+
+
+
+.home{
+  width: 400px;
+  height: 300px;
+}
+
+.office{
+    height: 300px;
+    width: 400px;
+}
+
+.modular{
+    height: 300px;
+    width: 400px;
+}
